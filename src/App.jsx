@@ -25,7 +25,7 @@ export default function App() {
     setQuote(getRandomQuote(quote));
   }
 
-  const tweetUrl = `https://twitter.com/intent/tweet?text="${quote.text}" - ${quote.author}`;
+  const tweetUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(`"${quote.text}" - ${quote.author}`)}`;
 
   return (
     <div className="wrapper" style={{ backgroundColor: color }}>
@@ -39,8 +39,8 @@ export default function App() {
           — {quote.author}
         </p>
 
-        <div className="buttons"
-          
+        <div className="buttons">
+          <a
             id="tweet-quote"
             href={tweetUrl}
             target="_blank"
@@ -48,7 +48,7 @@ export default function App() {
             style={{ backgroundColor: color }}
           >
             Tweet
-          
+          </a>
 
           <button
             id="new-quote"
