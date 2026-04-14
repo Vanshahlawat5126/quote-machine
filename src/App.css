@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.7s ease;
+}
+
+#quote-box {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+#text {
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 16px;
+  transition: color 0.7s ease;
+  line-height: 1.6;
+}
+
+#author {
+  font-size: 1rem;
+  text-align: right;
+  margin-bottom: 32px;
+  transition: color 0.7s ease;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#tweet-quote,
+#new-quote {
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.7s ease, opacity 0.2s;
+}
+
+#tweet-quote:hover,
+#new-quote:hover {
+  opacity: 0.85;
+}
